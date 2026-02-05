@@ -1,0 +1,155 @@
+
+*{
+  div{
+    border: 1px solid black;
+  }
+}
+.main{
+  max-width: 1200px;
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+
+}
+.first{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.b1{
+  flex: 1;
+  display: flex;
+
+}
+.b2{
+  flex: 1;
+}
+.b2 img{
+  width: 60px;
+  height: 60px;
+}
+.b3{
+  flex: 9;
+  font-size: 200%;
+  margin-top: 15px;
+}
+.b4{
+  flex: 4;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 5px;
+  margin-right: 5px;
+
+}
+.b4 input{
+  width: 320px;
+  height:58px ;
+  border-radius: 16px;
+  justify-content: center;
+
+}
+.search {
+  background-image: url("search.png");
+  background-position: 10px center;
+  background-repeat: no-repeat;
+  background-size: 20px;
+  padding-left: 40px; /* space for image */
+}
+
+.second{
+  flex: 8;
+  display: flex;
+  flex-direction: row;
+}
+.a1{
+  flex: 3;
+}
+.a2{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.q1{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.y1{
+  flex: 1;
+  display: flex;
+}
+.p1{
+  flex: 6;
+  font-size: 120%;
+  
+}
+.p2{
+  flex: 1;
+  font-size: 180%;
+  text-align: center;
+}
+.y2{
+  flex: 1;
+ 
+}
+
+.y3{
+  flex: 1;
+   display: flex;
+  flex-direction: row;
+}
+.l1{
+  flex: 4;
+}
+.l2{
+  flex: 2;
+}
+.y4{
+  flex: 1;
+}
+.y5{
+  flex: 4;
+  display: flex;
+  flex-direction: column;
+}
+.j1{
+  flex: 1;
+  display: flex;
+}
+.g1{
+  flex: 1;
+  display: flex;
+}
+.d1{
+  flex: 1;
+}
+.d2{
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+}
+.f1{
+  flex: 1;
+}
+.f2{
+  flex: 1;
+}
+.f3{
+  flex: 1;
+}
+
+.j2{
+  flex: 1;
+}
+.j3{
+  flex: 1;
+}
+.y6{
+  flex: 1;
+}
+.y7{
+  flex: 1;
+}
+.y8{
+  flex: 1;
+}
